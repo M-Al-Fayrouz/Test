@@ -49,7 +49,7 @@
     }
     </script>
 
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Cinzel:wght@700;800;900&family=Montserrat:wght@700;800;900&family=Reem+Kufi:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Montserrat:wght@700;800;900&family=Reem+Kufi:wght@700&display=swap" rel="stylesheet">
     
     <style>
         :root {
@@ -71,6 +71,7 @@
             background-color: #090b0d !important;
             overscroll-behavior-y: none;
             min-height: 100%;
+            font-size: 16px;
         }
 
         body {
@@ -80,7 +81,9 @@
             margin: 0;
             padding: 0;
             font-family: 'Cairo', sans-serif;
-            color: #f4f6f8;
+            font-size: 15px;
+            line-height: 1.65;
+            color: #f8fafc;
             background-color: #090b0d !important;
             background-image:
                 radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.11) 0%, transparent 55%),
@@ -97,25 +100,25 @@
             transition: opacity 0.4s ease;
         }
         .loader-pulse { animation: pulse-logo 1.6s infinite ease-in-out; text-align: center; }
-        @keyframes pulse-logo { 0%, 100% { opacity: 0.5; transform: scale(0.97); } 50% { opacity: 1; transform: scale(1.03); } }
+        @keyframes pulse-logo { 0%, 100% { opacity: 0.55; transform: scale(0.97); } 50% { opacity: 1; transform: scale(1.03); } }
 
         /* الهوية البصرية للشعار */
         .logo-lockup {
             display: inline-flex; flex-direction: column; align-items: center; justify-content: center;
             user-select: none;
         }
-        .logo-lockup svg { width: 78px; height: 74px; filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.65)); }
+        .logo-lockup svg { width: 82px; height: 78px; filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.65)); }
         .logo-brand-en {
-            font-family: 'Cinzel', 'Montserrat', serif;
-            font-size: 27px; font-weight: 900; letter-spacing: 3.5px;
-            background: linear-gradient(180deg, #fff0b3 0%, #d4af37 52%, #9a771b 100%);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 28px; font-weight: 900; letter-spacing: 3px;
+            background: linear-gradient(180deg, #fff1b8 0%, #e0ba43 55%, #a8821d 100%);
             -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-            margin-top: 4px; line-height: 1.1;
+            margin-top: 6px; line-height: 1.15;
         }
         .logo-sub-en {
             font-family: 'Montserrat', sans-serif;
-            font-size: 11px; font-weight: 800; letter-spacing: 4.5px;
-            color: #c7a442; margin-top: 3px; text-transform: uppercase;
+            font-size: 13px; font-weight: 800; letter-spacing: 3.5px;
+            color: #e3c258; margin-top: 4px; text-transform: uppercase; line-height: 1.2;
         }
 
         /* النوافذ المنبثقة */
@@ -130,20 +133,20 @@
             max-height: 90vh; overflow-y: auto; position: relative;
             box-shadow: 0 20px 50px rgba(0,0,0,0.75);
         }
-        .modal-box h3 { color: var(--secondary); text-align: center; margin: 0 0 18px; font-weight: 900; font-size: 20px; }
+        .modal-box h3 { font-family: 'Reem Kufi', sans-serif; color: var(--secondary-light); text-align: center; margin: 0 0 18px; font-weight: 700; font-size: 22px; }
         .m-input, .m-select {
-            width: 100%; padding: 12px 14px; margin-bottom: 10px; border-radius: 12px;
+            width: 100%; padding: 13px 15px; margin-bottom: 10px; border-radius: 12px;
             border: 1px solid #2c333a; background: #0b0e11; color: #fff;
-            font-family: 'Cairo'; font-size: 14px; text-align: right; transition: 0.2s;
+            font-family: 'Cairo'; font-size: 14px; font-weight: 700; text-align: right; transition: 0.2s;
         }
         .m-input:focus, .m-select:focus { border-color: var(--secondary); }
         .grid-inputs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
         .btn-send-data {
             background: linear-gradient(135deg, var(--secondary), var(--secondary-light)); color: #000;
-            width: 100%; padding: 14px; border-radius: 12px; font-weight: 900;
+            width: 100%; padding: 14px; border-radius: 12px; font-family: 'Cairo'; font-weight: 900;
             border: none; cursor: pointer; font-size: 16px; margin-top: 10px; transition: 0.3s;
         }
-        .btn-send-data:disabled { background: #262b30; color: #666; cursor: not-allowed; opacity: 0.7; }
+        .btn-send-data:disabled { background: #262b30; color: #7c8792; cursor: not-allowed; opacity: 0.75; }
 
         #successState { display: none; text-align: center; padding: 30px 10px; animation: fadeIn 0.4s ease; }
         @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
@@ -159,24 +162,24 @@
 
         /* الهيدر */
         .header-bar {
-            padding: 28px 15px 20px; text-align: center;
+            padding: 28px 15px 22px; text-align: center;
             background: linear-gradient(to bottom, rgba(212, 175, 55, 0.09), transparent);
             border-bottom: 1px solid rgba(212, 175, 55, 0.15);
             position: relative;
         }
         .company-subtitle {
-            font-family: 'Reem Kufi', sans-serif; font-size: 22px; color: var(--secondary);
-            font-weight: 700; margin-top: 8px; display: block;
+            font-family: 'Reem Kufi', sans-serif; font-size: 25px; color: var(--secondary-light);
+            font-weight: 700; margin-top: 10px; display: block; line-height: 1.45;
         }
 
         /* شريط الإحصائيات الحية */
         .live-stats-bar {
-            display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 12px auto 0;
+            display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 14px auto 0;
             max-width: 440px;
         }
         .stat-chip {
-            background: rgba(255,255,255,0.04); border: 1px solid rgba(212, 175, 55, 0.28);
-            padding: 5px 13px; border-radius: 20px; font-size: 12px; font-weight: 800; color: #e2e8f0;
+            background: rgba(255,255,255,0.05); border: 1px solid rgba(212, 175, 55, 0.32);
+            padding: 6px 14px; border-radius: 20px; font-family: 'Cairo'; font-size: 13px; font-weight: 800; color: #f1f5f9;
             display: inline-flex; align-items: center; gap: 6px; cursor: pointer; transition: 0.2s;
         }
         .stat-chip:hover { border-color: var(--secondary); }
@@ -193,12 +196,12 @@
         .add-unit-btn {
             background: linear-gradient(135deg, rgba(212, 175, 55, 0.18), rgba(212, 175, 55, 0.04));
             border: 1.5px solid rgba(212, 175, 55, 0.75); border-radius: 16px; padding: 15px;
-            text-align: center; cursor: pointer; margin-bottom: 22px; font-weight: 900;
+            text-align: center; cursor: pointer; margin-bottom: 22px; font-family: 'Cairo'; font-weight: 900; font-size: 15px;
             color: var(--secondary-light); transition: 0.3s; box-shadow: 0 4px 20px rgba(0,0,0,0.3);
         }
         .add-unit-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 25px var(--secondary-glow); }
 
-        .section-title { font-family: 'Reem Kufi', sans-serif; font-size: 21px; color: #fff; font-weight: 700; text-align: center; margin-bottom: 18px; }
+        .section-title { font-family: 'Reem Kufi', sans-serif; font-size: 23px; color: #ffffff; font-weight: 700; text-align: center; margin-bottom: 18px; line-height: 1.45; }
 
         /* كروت المدن */
         .card-city {
@@ -216,11 +219,11 @@
             transform: translateY(-4px); border-color: var(--secondary);
             box-shadow: 0 12px 30px var(--secondary-glow);
         }
-        .card-city h3 { font-family: 'Reem Kufi', sans-serif; font-size: 25px; font-weight: 700; color: var(--secondary); margin: 0; }
-        .card-city p { font-size: 13px; color: #9aa5b1; margin-top: 6px; font-weight: 700; }
+        .card-city h3 { font-family: 'Reem Kufi', sans-serif; font-size: 27px; font-weight: 700; color: var(--secondary-light); margin: 0; line-height: 1.45; }
+        .card-city p { font-family: 'Cairo', sans-serif; font-size: 14px; color: #cbd5e1; margin-top: 6px; font-weight: 700; }
         .city-badge {
-            display: inline-block; margin-top: 10px; background: rgba(0, 230, 118, 0.12);
-            color: var(--available); padding: 4px 12px; border-radius: 12px; font-size: 11px; font-weight: 800;
+            display: inline-block; margin-top: 10px; background: rgba(0, 230, 118, 0.14);
+            color: var(--available); padding: 5px 14px; border-radius: 12px; font-size: 12px; font-weight: 800;
         }
 
         /* صندوق التواصل السريع */
@@ -228,39 +231,39 @@
             background: var(--card-bg); border-radius: 22px; padding: 22px;
             border: 1px dashed rgba(212, 175, 55, 0.5); margin-top: 26px; text-align: center;
         }
-        .quick-contact-box h4 { color: #fff; margin: 0 0 8px; font-size: 16px; font-weight: 900; }
-        .quick-contact-box p { color: #8c98a4; margin: 0 0 15px; font-size: 12px; font-weight: 700; }
+        .quick-contact-box h4 { font-family: 'Reem Kufi', sans-serif; color: #fff; margin: 0 0 8px; font-size: 19px; font-weight: 700; line-height: 1.45; }
+        .quick-contact-box p { font-family: 'Cairo', sans-serif; color: #b6c2cf; margin: 0 0 15px; font-size: 13px; font-weight: 700; }
         .qc-form-group { display: flex; gap: 10px; flex-direction: column; }
         .qc-input {
             width: 100%; padding: 13px 15px; border-radius: 12px; border: 1px solid #2c333a;
-            background: #0b0e11; color: #fff; font-family: 'Cairo'; font-size: 14px; text-align: right;
+            background: #0b0e11; color: #fff; font-family: 'Cairo'; font-size: 15px; font-weight: 700; text-align: right;
         }
         .qc-btn {
             background: linear-gradient(135deg, var(--secondary), var(--secondary-light)); color: #000;
             font-weight: 900; border: none; padding: 13px 20px; border-radius: 12px;
             cursor: pointer; font-family: 'Cairo'; font-size: 15px; transition: 0.3s; width: 100%;
         }
-        .qc-btn:disabled { background: #262b30; color: #666; cursor: not-allowed; }
-        .qc-error-msg { color: #ff4d4d; font-size: 12px; font-weight: 700; text-align: right; display: none; }
+        .qc-btn:disabled { background: #262b30; color: #7c8792; cursor: not-allowed; }
+        .qc-error-msg { color: #ff5c5c; font-size: 13px; font-weight: 800; text-align: right; display: none; }
 
         /* أزرار المشاريع */
         .project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
         .card-project {
             background: var(--card-bg); border-radius: 18px; padding: 24px 12px;
             text-align: center; border: 1px solid rgba(255,255,255,0.08); cursor: pointer;
-            font-family: 'Reem Kufi', sans-serif; font-weight: 700; font-size: 18px; transition: 0.3s; display: flex;
-            flex-direction: column; align-items: center; justify-content: center; min-height: 95px;
-            box-shadow: 0 6px 20px rgba(0,0,0,0.3); gap: 6px;
+            font-family: 'Reem Kufi', sans-serif; font-weight: 700; font-size: 20px; transition: 0.3s; display: flex;
+            flex-direction: column; align-items: center; justify-content: center; min-height: 98px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3); gap: 6px; line-height: 1.4;
         }
         .card-project:hover, .card-project:active {
-            border-color: var(--secondary); color: var(--secondary); transform: translateY(-3px);
+            border-color: var(--secondary); color: var(--secondary-light); transform: translateY(-3px);
         }
-        .proj-count-sub { font-family: 'Cairo', sans-serif; font-size: 11px; color: #8c98a4; font-weight: 700; }
+        .proj-count-sub { font-family: 'Cairo', sans-serif; font-size: 12px; color: #b6c2cf; font-weight: 800; }
 
         /* زر الرجوع */
         .btn-back {
-            background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.15);
-            color: #fff; padding: 10px 20px; border-radius: 14px; font-weight: 800;
+            background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16);
+            color: #fff; padding: 10px 20px; border-radius: 14px; font-weight: 800; font-size: 14px;
             cursor: pointer; margin-bottom: 16px; font-family: 'Cairo'; display: inline-flex;
             align-items: center; gap: 6px; transition: 0.2s;
         }
@@ -273,8 +276,8 @@
         }
         .quick-pills::-webkit-scrollbar { display: none; }
         .pill-btn {
-            background: #161b20; border: 1px solid #2c333a; color: #bbb;
-            padding: 8px 15px; border-radius: 20px; font-family: 'Cairo'; font-size: 12px;
+            background: #161b20; border: 1px solid #2c333a; color: #d8e0e8;
+            padding: 8px 16px; border-radius: 20px; font-family: 'Cairo'; font-size: 13px;
             font-weight: 800; white-space: nowrap; cursor: pointer; transition: 0.2s;
         }
         .pill-btn.active {
@@ -291,7 +294,7 @@
         @media (min-width: 850px) { .apt-card { margin-bottom: 0; } }
         .apt-card:hover { transform: translateY(-4px); }
         .is-available { border-top: 4px solid var(--available); }
-        .is-sold { border-top: 4px solid var(--sold); opacity: 0.78; }
+        .is-sold { border-top: 4px solid var(--sold); opacity: 0.82; }
         
         .img-container { width: 100%; height: 220px; background: #000; overflow: hidden; position: relative; }
         .img-container img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
@@ -299,61 +302,61 @@
 
         .apt-content { padding: 20px; }
         .apt-header-row { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; gap: 8px; }
-        .apt-location { font-size: 13px; color: var(--secondary); font-weight: 800; display: block; }
-        .apt-title { font-size: 19px; font-weight: 900; color: #fff; margin-top: 2px; }
+        .apt-location { font-size: 13px; color: var(--secondary-light); font-weight: 800; display: block; }
+        .apt-title { font-family: 'Reem Kufi', sans-serif; font-size: 21px; font-weight: 700; color: #fff; margin-top: 3px; line-height: 1.4; }
         
         .badges-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
         .video-tag-badge {
-            display: inline-flex; align-items: center; gap: 4px; background: rgba(24, 119, 242, 0.18);
-            color: #6ab0ff; border: 1px solid rgba(24, 119, 242, 0.4); padding: 2px 9px;
-            border-radius: 8px; font-size: 11px; font-weight: 800;
+            display: inline-flex; align-items: center; gap: 4px; background: rgba(24, 119, 242, 0.2);
+            color: #7cc0ff; border: 1px solid rgba(24, 119, 242, 0.45); padding: 3px 10px;
+            border-radius: 8px; font-size: 12px; font-weight: 800;
         }
         .deal-tag-badge {
-            display: inline-flex; align-items: center; gap: 4px; background: rgba(212, 175, 55, 0.16);
-            color: var(--secondary-light); border: 1px solid rgba(212, 175, 55, 0.45); padding: 2px 9px;
-            border-radius: 8px; font-size: 11px; font-weight: 800;
+            display: inline-flex; align-items: center; gap: 4px; background: rgba(212, 175, 55, 0.18);
+            color: var(--secondary-light); border: 1px solid rgba(212, 175, 55, 0.5); padding: 3px 10px;
+            border-radius: 8px; font-size: 12px; font-weight: 800;
         }
 
         .card-top-actions { display: flex; gap: 6px; flex-shrink: 0; }
         .btn-icon-action {
-            background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);
-            color: #fff; height: 36px; padding: 0 10px; border-radius: 11px;
+            background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14);
+            color: #fff; height: 36px; padding: 0 11px; border-radius: 11px;
             display: inline-flex; align-items: center; justify-content: center; gap: 4px;
             cursor: pointer; text-decoration: none; font-size: 12px; font-weight: 800;
             font-family: 'Cairo'; transition: 0.2s;
         }
         .btn-icon-action:hover { background: rgba(212, 175, 55, 0.2); border-color: var(--secondary); }
-        .btn-icon-action.saved { background: rgba(212, 175, 55, 0.22); color: var(--secondary-light); border-color: var(--secondary); }
-        .btn-icon-action.compared { background: rgba(0, 230, 118, 0.18); color: var(--available); border-color: var(--available); }
+        .btn-icon-action.saved { background: rgba(212, 175, 55, 0.24); color: var(--secondary-light); border-color: var(--secondary); }
+        .btn-icon-action.compared { background: rgba(0, 230, 118, 0.2); color: var(--available); border-color: var(--available); }
 
         .apt-specs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 15px; }
         .spec-item {
-            background: rgba(0,0,0,0.3); padding: 9px 6px; border-radius: 12px;
-            border: 1px solid rgba(255,255,255,0.05); text-align: center;
+            background: rgba(0,0,0,0.32); padding: 10px 6px; border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.06); text-align: center;
         }
-        .spec-label { display: block; font-size: 10px; color: #88929b; font-weight: 700; margin-bottom: 2px; }
-        .spec-value { display: block; font-size: 12px; color: #f0f4f8; font-weight: 800; }
+        .spec-label { display: block; font-size: 11px; color: #a7b3bf; font-weight: 700; margin-bottom: 3px; }
+        .spec-value { display: block; font-size: 13px; color: #ffffff; font-weight: 800; }
 
         .price-box-container {
-            background: rgba(0,0,0,0.35); padding: 14px; border-radius: 16px;
-            margin-bottom: 15px; border: 1px solid rgba(212, 175, 55, 0.18);
+            background: rgba(0,0,0,0.36); padding: 14px; border-radius: 16px;
+            margin-bottom: 15px; border: 1px solid rgba(212, 175, 55, 0.2);
         }
-        .price-line { display: flex; justify-content: space-between; margin-bottom: 6px; align-items: center; }
-        .pl-label { font-size: 12px; color: #9aa5b1; font-weight: 700; }
-        .pl-val { font-size: 14px; color: var(--secondary); font-weight: 900; }
+        .price-line { display: flex; justify-content: space-between; margin-bottom: 7px; align-items: center; }
+        .pl-label { font-size: 13px; color: #b8c4d0; font-weight: 700; }
+        .pl-val { font-size: 14px; color: var(--secondary-light); font-weight: 900; }
 
         /* الحاسبة المتطورة */
         .calculator-box {
-            background: rgba(212, 175, 55, 0.06); border: 1px solid rgba(212, 175, 55, 0.25);
-            border-radius: 14px; padding: 12px; margin-bottom: 15px;
+            background: rgba(212, 175, 55, 0.07); border: 1px solid rgba(212, 175, 55, 0.28);
+            border-radius: 14px; padding: 13px; margin-bottom: 15px;
         }
         .calc-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
-        .calc-title { font-size: 12px; color: var(--secondary); font-weight: 900; }
+        .calc-title { font-size: 13px; color: var(--secondary-light); font-weight: 900; }
         .calc-mode-toggle {
-            background: #0b0e11; border: 1px solid #333; color: #fff; font-family: 'Cairo';
-            font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 8px; cursor: pointer;
+            background: #0b0e11; border: 1px solid #3a424b; color: #fff; font-family: 'Cairo';
+            font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 8px; cursor: pointer;
         }
-        .calc-label-container { display: flex; justify-content: space-between; font-size: 11px; color: #bbb; margin-bottom: 5px; font-weight: 700; }
+        .calc-label-container { display: flex; justify-content: space-between; font-size: 12px; color: #d4dde6; margin-bottom: 6px; font-weight: 700; }
         .calc-slider { width: 100%; -webkit-appearance: none; background: #0b0e11; height: 6px; border-radius: 3px; accent-color: var(--secondary); }
         .calc-slider::-webkit-slider-thumb { -webkit-appearance: none; width: 16px; height: 16px; border-radius: 50%; background: var(--secondary); cursor: pointer; }
 
@@ -363,7 +366,7 @@
         .btn-fb-video {
             background: linear-gradient(135deg, #1877F2, #0d5bbd); color: #fff;
             text-align: center; padding: 13px; border-radius: 14px; cursor: pointer;
-            font-weight: 900; display: flex; align-items: center; justify-content: center;
+            font-family: 'Cairo'; font-weight: 900; display: flex; align-items: center; justify-content: center;
             gap: 8px; box-shadow: 0 4px 15px rgba(24, 119, 242, 0.35);
             border: 1px solid rgba(255,255,255,0.15); width: 100%; font-size: 15px;
             text-decoration: none; transition: 0.25s;
@@ -373,7 +376,7 @@
         .btn-preview-neon {
             background: linear-gradient(135deg, #00e676, #00c853); color: #000;
             text-align: center; padding: 14px; border-radius: 14px; cursor: pointer;
-            font-weight: 900; display: flex; align-items: center; justify-content: center;
+            font-family: 'Cairo'; font-weight: 900; display: flex; align-items: center; justify-content: center;
             gap: 8px; box-shadow: 0 5px 20px rgba(0, 230, 118, 0.3);
             border: none; width: 100%; font-size: 16px; text-decoration: none; transition: 0.25s;
         }
@@ -381,9 +384,9 @@
 
         .hidden { display: none !important; }
         .units-counter {
-            background: rgba(212, 175, 55, 0.12); color: var(--secondary); text-align: center;
-            padding: 12px; border-radius: 14px; margin-bottom: 14px; font-size: 14px;
-            font-weight: 900; border: 1px dashed rgba(212, 175, 55, 0.5);
+            background: rgba(212, 175, 55, 0.14); color: var(--secondary-light); text-align: center;
+            padding: 12px; border-radius: 14px; margin-bottom: 14px; font-family: 'Cairo'; font-size: 15px;
+            font-weight: 900; border: 1px dashed rgba(212, 175, 55, 0.55);
         }
         .sold-badge-overlay {
             position: absolute; top: 14px; left: 14px; background: var(--sold); color: #fff;
@@ -399,35 +402,35 @@
             align-items: center; justify-content: space-between; gap: 10px;
         }
         .compare-bar.show { display: flex; }
-        .compare-bar-text { font-size: 12px; font-weight: 900; color: #fff; }
+        .compare-bar-text { font-size: 13px; font-weight: 900; color: #fff; }
         .compare-bar-btns { display: flex; gap: 6px; }
         .btn-cmp-open {
             background: var(--secondary); color: #000; border: none; border-radius: 10px;
             padding: 7px 12px; font-family: 'Cairo'; font-size: 12px; font-weight: 900; cursor: pointer;
         }
         .btn-cmp-clear {
-            background: rgba(255,255,255,0.08); color: #ccc; border: none; border-radius: 10px;
-            padding: 7px 10px; font-family: 'Cairo'; font-size: 11px; font-weight: 800; cursor: pointer;
+            background: rgba(255,255,255,0.1); color: #e2e8f0; border: none; border-radius: 10px;
+            padding: 7px 10px; font-family: 'Cairo'; font-size: 12px; font-weight: 800; cursor: pointer;
         }
 
         /* جدول المقارنة داخل المودال */
-        .cmp-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+        .cmp-table { width: 100%; border-collapse: collapse; font-size: 13px; }
         .cmp-table th, .cmp-table td {
-            border: 1px solid rgba(255,255,255,0.1); padding: 9px 7px; text-align: center;
+            border: 1px solid rgba(255,255,255,0.12); padding: 9px 7px; text-align: center;
         }
-        .cmp-table th { background: rgba(212, 175, 55, 0.14); color: var(--secondary-light); font-weight: 900; }
-        .cmp-label-col { background: rgba(0,0,0,0.35); color: #9aa5b1; font-weight: 800; width: 26%; }
+        .cmp-table th { background: rgba(212, 175, 55, 0.16); color: var(--secondary-light); font-weight: 900; }
+        .cmp-label-col { background: rgba(0,0,0,0.35); color: #cbd5e1; font-weight: 800; width: 28%; }
 
         /* البحث والفلاتر */
         .search-input {
             width: 100%; padding: 13px 18px; border-radius: 14px;
             border: 1px solid rgba(212, 175, 55, 0.35); background: #14181c;
-            color: #fff; font-family: 'Cairo'; font-size: 14px; text-align: right; margin-bottom: 10px;
+            color: #fff; font-family: 'Cairo'; font-size: 14px; font-weight: 700; text-align: right; margin-bottom: 10px;
         }
         .filter-options-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 16px; }
         .filter-select {
-            padding: 10px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.1);
-            background: #14181c; color: #ccc; font-family: 'Cairo'; font-size: 13px;
+            padding: 11px 12px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.14);
+            background: #14181c; color: #f1f5f9; font-family: 'Cairo'; font-size: 13px; font-weight: 700;
             text-align: right; cursor: pointer; width: 100%;
         }
 
@@ -447,9 +450,9 @@
         .custom-popup-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.85); backdrop-filter: blur(8px); z-index: 999999; align-items: center; justify-content: center; padding: 20px; }
         .custom-popup-box { background: #14181c; border: 1.5px solid var(--secondary); border-radius: 22px; padding: 28px 20px; max-width: 360px; width: 100%; text-align: center; }
         .popup-icon-circle { width: 60px; height: 60px; background: rgba(212, 175, 55, 0.12); border: 2px solid var(--secondary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; font-size: 26px; }
-        .popup-title { font-size: 19px; font-weight: 900; color: #fff; margin-bottom: 8px; }
-        .popup-desc { font-size: 13px; color: #aaa; line-height: 1.6; margin-bottom: 20px; }
-        .popup-close-btn { background: var(--secondary); color: #000; border: none; padding: 10px 28px; border-radius: 10px; font-weight: 900; font-family: 'Cairo'; cursor: pointer; }
+        .popup-title { font-family: 'Reem Kufi', sans-serif; font-size: 21px; font-weight: 700; color: #fff; margin-bottom: 8px; }
+        .popup-desc { font-size: 14px; color: #cbd5e1; line-height: 1.65; margin-bottom: 20px; }
+        .popup-close-btn { background: var(--secondary); color: #000; border: none; padding: 10px 28px; border-radius: 10px; font-weight: 900; font-size: 14px; font-family: 'Cairo'; cursor: pointer; }
     </style>
 </head>
 <body>
@@ -539,13 +542,13 @@
                         </div>
                     </div>
                     <button type="button" id="submitBtn" class="btn-send-data" disabled onclick="submitMUnit()">إرسال للمراجعة</button>
-                    <div onclick="closeM()" style="color:#777; text-align:center; margin-top:15px; font-size:13px; cursor:pointer;">إلغاء</div>
+                    <div onclick="closeM()" style="color:#b6c2cf; text-align:center; margin-top:15px; font-size:14px; font-weight:700; cursor:pointer;">إلغاء</div>
                 </form>
             </div>
             <div id="successState">
                 <div class="conf-circle"><span style="font-size:32px;">✓</span></div>
-                <h2 style="color:var(--available); font-weight:900; margin-bottom:10px;">تم استلام بياناتك</h2>
-                <p style="color:#888; font-size:14px; line-height:1.6;">سيتم مراجعة الوحدة ونشرها فوراً<br>شكراً لثقتك في الفيروز للعقارات</p>
+                <h2 style="font-family:'Reem Kufi',sans-serif; color:var(--available); font-weight:700; margin-bottom:10px;">تم استلام بياناتك</h2>
+                <p style="color:#cbd5e1; font-size:14px; line-height:1.65;">سيتم مراجعة الوحدة ونشرها فوراً<br>شكراً لثقتك في الفيروز للعقارات</p>
                 <a href="javascript:location.reload()" class="btn-home">العودة للرئيسية</a>
             </div>
         </div>
@@ -682,7 +685,6 @@
         let calcModes = {};
         let compareIds = [];
 
-        // إنشاء مفتاح ثابت لكل وحدة بناءً على بياناتها الأساسية ليبقى صالحاً حتى لو تغير ترتيب الصفوف
         function getUnitUid(row) {
             return [
                 (row[0] || '').toString().trim(),
@@ -693,7 +695,6 @@
             ].join('|');
         }
 
-        // تحميل وحفظ المفضلة لمدة سنة كاملة مع تجديد تلقائي عند الزيارة
         function loadFavorites() {
             try {
                 const raw = localStorage.getItem(FAVORITES_KEY);
@@ -705,7 +706,6 @@
 
                 for (const [uid, expiry] of Object.entries(parsed)) {
                     if (typeof expiry === 'number' && expiry > now) {
-                        // تجديد صلاحية المفضلة لسنة من تاريخ دخول العميل الحالي
                         cleaned[uid] = now + ONE_YEAR_MS;
                         changed = true;
                     } else {
@@ -1082,7 +1082,7 @@
             });
             
             if(allData.length === 0) { 
-                document.getElementById('apartmentList').innerHTML = '<div style="text-align:center; padding:50px; color:#888; grid-column:span 2;">جاري تحميل الوحدات...</div>'; 
+                document.getElementById('apartmentList').innerHTML = '<div style="text-align:center; padding:50px; color:#b6c2cf; grid-column:span 2;">جاري تحميل الوحدات...</div>'; 
                 return; 
             }
             
@@ -1187,7 +1187,6 @@
                 ? `وحداتك المحفوظة (${dataArray.length}) — محفوظة لمدة سنة`
                 : `متاح ${availableCount} وحدة حالياً`;
 
-            // حساب متوسط الأوفر في المجموعة الحالية لإبراز الأوفر المميز تلقائياً
             const overValues = dataArray
                 .filter(r => !(r[11]||"").includes("بيع") && !(r[11]||"").includes("تعاقد"))
                 .map(r => parseFloat(r[7]) || 0)
@@ -1271,17 +1270,17 @@
                             </div>
                             <input type="range" id="slider-years-${index}" class="calc-slider" min="1" max="10" value="${yearsCount}" oninput="configureInteractiveInstallment(${index}, ${totalRemaining})">
                             <div style="display:flex; justify-content:space-between; margin-top:8px; font-size:12px; border-top:1px dashed rgba(255,255,255,0.08); padding-top:8px;">
-                                <span style="color:#aaa;">القسط المتوقع:</span>
+                                <span style="color:#cbd5e1;">القسط المتوقع:</span>
                                 <span id="calc-result-${index}" style="color:var(--available); font-weight:900;">${fmt(instPayment)} ج.م</span>
                             </div>
                         </div>
                         ` : ''}
 
                         <div class="price-box-container">
-                            <div class="price-line"><span class="pl-label">المدفوع:</span><span class="pl-val" style="color:#eee">${fmt(paid)} ج.م</span></div>
-                            <div class="price-line"><span class="pl-label">الأوفر:</span><span class="pl-val" style="color:#ff5252">+ ${fmt(over)} ج.م</span></div>
+                            <div class="price-line"><span class="pl-label">المدفوع:</span><span class="pl-val" style="color:#f8fafc">${fmt(paid)} ج.م</span></div>
+                            <div class="price-line"><span class="pl-label">الأوفر:</span><span class="pl-val" style="color:#ff6b6b">+ ${fmt(over)} ج.م</span></div>
                             <div style="margin-top:12px; background:${isSold ? 'rgba(255,42,42,0.1)' : 'rgba(0,230,118,0.1)'}; padding:14px; border-radius:14px; border:1.5px solid ${isSold ? 'var(--sold)' : 'var(--available)'}; text-align:center;">
-                                <div style="color:${isSold ? 'var(--sold)' : 'var(--available)'}; font-weight:900; font-size:14px;">المطلوب كاش حالياً</div>
+                                <div style="color:${isSold ? '#ff6b6b' : 'var(--available)'}; font-weight:900; font-size:14px;">المطلوب كاش حالياً</div>
                                 <div style="color:#fff; font-size:23px; font-weight:900;">${fmt(cashNow)} ج.م</div>
                             </div>
                         </div>
@@ -1295,15 +1294,15 @@
                             ` : ''}
 
                             ${isSold ? 
-                                `<div style="text-align:center; padding:14px; background:#1c2126; color:#666; border-radius:14px; font-weight:900;">هذه الوحدة غير متاحة</div>` : 
+                                `<div style="text-align:center; padding:14px; background:#1c2126; color:#94a3b8; border-radius:14px; font-weight:900;">هذه الوحدة غير متاحة</div>` : 
                                 `<a href="https://wa.me/201212229797?text=${waMsg}" target="_blank" class="btn-preview-neon">طلب معاينة عبر واتساب</a>`
                             }
                         </div>
                     </div>
                 </div>`;
             });
-            list.innerHTML = h || `<div style="text-align:center; padding:45px 20px; color:#9aa5b1; grid-column:span 2; background:rgba(22,27,32,0.7); border-radius:20px; border:1px dashed rgba(212,175,55,0.3);">
-                <div style="margin-bottom:12px; font-weight:800;">${activeQuickPill === 'saved' ? 'لا توجد وحدات محفوظة حالياً — اضغط "☆ حفظ" على أي وحدة لتبقى معك لمدة سنة' : 'لا توجد وحدات تطابق خيارات التصفية الحالية'}</div>
+            list.innerHTML = h || `<div style="text-align:center; padding:45px 20px; color:#cbd5e1; grid-column:span 2; background:rgba(22,27,32,0.7); border-radius:20px; border:1px dashed rgba(212,175,55,0.3);">
+                <div style="margin-bottom:12px; font-weight:800; font-size:14px;">${activeQuickPill === 'saved' ? 'لا توجد وحدات محفوظة حالياً — اضغط "☆ حفظ" على أي وحدة لتبقى معك لمدة سنة' : 'لا توجد وحدات تطابق خيارات التصفية الحالية'}</div>
                 <a href="https://wa.me/201212229797?text=${encodeURIComponent('مرحباً الفيروز للعقارات، أرغب في ترشيح وحدات مناسبة في ' + (window.curCity || 'المنصورة الجديدة / دمياط الجديدة'))}" target="_blank" style="display:inline-block; background:var(--secondary); color:#000; padding:10px 20px; border-radius:12px; font-weight:900; text-decoration:none; font-size:13px;">اطلب ترشيح مخصص عبر واتساب</a>
             </div>`;
         }
